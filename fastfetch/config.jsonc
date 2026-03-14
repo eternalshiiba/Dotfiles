@@ -1,0 +1,86 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "/home/kim/Downloads/ascii-art.txt",
+  },
+  "display": {
+    "separator": " - ",
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "\u001b[36m Operating Sys. Information",
+    },
+    {
+      "type": "custom",
+      "format": "∘₊✧─────────────────────────────────────────────✧₊∘",
+    },
+    {
+      "type": "os",
+      "key": "Operating System",
+      "keyColor": "red",
+      "format": "{2}",
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel",
+      "format": "{sysname} {release} - {arch}",
+      "keyColor": "yellow",
+    },
+    {
+      "type": "de",
+      "key": "Desktop Environment",
+      "format": "{pretty-name}, Version {version}",
+      "keyColor": "green",
+    },
+    {
+      "type": "wm",
+      "key": "Window Manager",
+      "format": "{pretty-name}, On {protocol-name}",
+      "keyColor": "blue",
+    },
+    {
+      "type": "bootmgr",
+      "key": "Boot Manager",
+      "format": "{name}",
+      "keyColor": "magenta",
+    },
+    {
+      "type": "custom",
+      "format": "∘₊✧─────────────────────────────────────────────✧₊∘",
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[36m Specifications",
+    },
+    {
+      "type": "custom",
+      "format": "∘₊✧────────────────────────────────────────────────────────────────────────────────✧₊∘",
+    },
+    {
+      "type": "gpu",
+      "key": "Graphics Processing Unit",
+      "format": "{name} by {vendor}.",
+      "keyColor": "green",
+    },
+    {
+      "type": "cpu",
+      "key": "Central Processing Unit",
+      "format": "{name} by {vendor}, {cores-physical} cores @ {freq-base}",
+      "keyColor": "red",
+    },
+    {
+      "type": "disk",
+      "key": "Solid-State Drive",
+      "format": "{name}, {size-used} out of {size-total} used. {years-fraction} years old.",
+      "keyColor": "magenta",
+    },
+    {
+      "type": "custom",
+      "format": "∘₊✧────────────────────────────────────────────────────────────────────────────────✧₊∘",
+    },
+    "colors",
+  ],
+}
